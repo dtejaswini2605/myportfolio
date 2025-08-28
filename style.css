@@ -1,0 +1,324 @@
+.back1
+{
+    background-color: black;
+    color: ghostwhite;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+*,*::before,*::after
+{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+.s1
+{
+    color: #FE004F;
+}
+/* nav tab module css start */
+.grid-container1
+{
+    display: grid;
+    grid-template-columns: auto auto;
+    margin-top: 10px;
+    padding-left: 200px;
+    padding-right: 200px;
+}
+.grid-item1
+{
+ margin-top:20px;    
+font-size: 50px;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.grid-item2
+{
+    display: grid;
+    grid-template-columns:auto auto auto auto auto;
+    margin-left:200px;
+}
+.grid-item2 > div
+{
+padding:30px;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+font-size: 25px; 
+}
+.grid-item2> div> a
+{
+    color:ghostwhite;
+    text-decoration:none;
+    position: relative;
+}
+.grid-item2> div> a::after
+{
+    content: "";
+    position: absolute;
+    background-color: #FE004F;
+    height: 3px;
+    width: 0;
+    left: 0;
+    bottom: -10px;
+    transition: 0.2s;
+}
+.grid-item2> div> a:hover:after
+{
+   width: 100px;
+}
+/* nav tab module css end */
+
+/* header module css start  */
+.s2
+{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.s3
+{
+    color: #FE004F;
+}
+.label1
+{
+    margin-top: 300px;
+    font-size: 45px;
+    padding-left:200px;
+    padding-right:200px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+/* header module css end */
+.dfbg
+{
+    background-color: rgb(20,20,20);
+    margin-top:300px;
+}
+/*about module css start */
+.grid-container2
+{
+    display: grid;
+    grid-template-columns: auto auto;
+    padding-top: 100px;
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.grid-item3
+{
+  margin-left:200px;
+}
+.ig1
+{
+ height:600px;
+ width:310px;
+ border-radius:30px;
+}
+.grid-item4
+{
+    margin-left:200px;
+    margin-right:100px;
+}
+.abt1
+{
+    font-size:80px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom:0px;
+    margin-top:0px;
+}
+.abt2
+{
+    margin-top:0px;
+    font-size:20px;
+    color: #ABAB9C;
+}
+/*about modulecss end */
+/*my services module css start */
+.myservices
+{
+    padding-left:200px;
+    padding-right:200px;
+    margin-top:200px;
+}
+.my1
+{
+    padding-left:100px;
+     margin-top:200px;
+    font-size:80px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.grid-container3
+{
+display:grid;
+grid-template-columns:auto auto auto;
+padding-left:100px;
+}
+.card1
+{
+background-color: rgb(40,40,40);
+height:210px;
+width:350px; 
+padding-left:40px;
+padding-top:40px;
+margin-left:50px;
+border-radius:20px;
+transition:background-color 0.5s, transform 0.5s;
+}
+.card1:hover
+{
+    background-color:#FE004F;
+    transform:translateY(-10px) ;
+}
+.card1 >p
+{
+    font-size:14px;
+}
+.card1 >a
+{
+    text-decoration:none;
+    color:white;
+}
+/*my services module css start */
+/*portfolio module css start */
+.portfolio
+{
+    padding-left:100px;
+    padding-right:100px;
+    margin-top:200px;
+}
+.work1
+{
+    font-size:80px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.grid-container4
+{
+   display:grid;
+   grid-template-columns: auto auto auto;
+}
+.p1
+{
+    height:400px;
+    border-radius:40px;
+    width: 300px;
+}
+.p2
+{
+    height:400px;
+    border-radius:40px;
+    width: 310px;
+}
+.p3
+{
+    height:400px;
+    border-radius:40px;
+    width:310px;
+}
+.see1
+{
+    text-align: center;
+    margin-top:50px;
+    margin-left: 650px;
+    margin-right:650px;
+    font-size:25px;
+    border: 1px solid #FE004F;
+    border-radius: 10px;
+
+}
+.see1:hover
+{
+    background-color: #FE004F;
+}
+/*portfolio module css end */
+
+/*contact module css starts */
+.Contact
+{
+    padding-left:100px;
+    padding-right:100px;
+    margin-top:200px;
+}
+.grid-container5
+{
+  display: grid;
+  grid-template-columns: auto auto;
+  column-gap:90px;
+}
+.c1
+{
+    font-size:50px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.grid-item11>.c2 ,.c3
+{
+font-size: 25px;
+margin-top: 10px;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.grid-item11 > button > a
+{
+    text-decoration: none;
+    color: ghostwhite;
+}
+.grid-item11 >button
+{
+ font-size: 15px;
+ padding: 10px;
+ border:none;
+ border-radius: 5px;
+ margin-top:10PX; ;
+ background-color: #FE004F;
+ text-align:center;
+ width:150px;
+ color: ghostwhite;
+ padding-top:15px;    
+}
+.grid-item12
+{
+margin-top:20px;
+}
+input
+{
+ width:800px;
+ height:50px;
+ padding-left:15px;
+ border:none ;
+ border-radius:5px;
+ margin-top:10PX; ;
+ background-color:#262626;
+ color:white;
+}
+
+.grid-item12 >form> div
+{
+  margin-bottom:30px;
+}
+textarea
+{
+ width:800px;
+ height:150px;
+ padding-left:15px;
+ border:none ;
+ border-radius:5px;
+ background-color: #262626;
+ color: white;
+ 
+}
+.grid-item12 >form >div > button
+{
+ font-size: 15px;
+ padding: 10px;
+ border:none ;
+ border-radius: 5px;
+ margin-top:10PX; ;
+ background-color: #FE004F;
+ width:150px;
+ color: ghostwhite;
+ padding-top:15px;    
+}
+/*contact module css end */
+
+/*copyrights module css start */
+.foot1
+{
+   background-color:rgb(74,74,74);
+    padding-top:20px;
+    text-align: center;
+    height: 50px;
+}
+.f1
+{
+    color: #FE004F;
+}
+/*copyrights module css ends  */
